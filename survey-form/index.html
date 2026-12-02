@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang='en'>
+  <head>
+    <title>Survey Form</title>
+    <meta charset='utf-8'>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel='stylesheet' href='styles.css'>
+  </head>
+
+  <body>
+    <main>
+
+      <header>
+        <h1 id="title">Service Feedback Survey</h1>
+        <p id="description">
+          Tell us how your visit went! Rate each part of our service from Very Dissatisfied to Very Satisfied and leave your suggestions below.
+        </p>
+        <p class="sample-note">Sample web, do NOT put your personal informations.</p>
+      </header>
+
+      <form id="survey-form" method="post" action="https://register-demo.freecodecamp.org">
+
+        <fieldset>
+          <legend>About You</legend>
+
+          <label for='name' id='name-label'>Name (Last name, First name M.I.): 
+            <input 
+            id='name' 
+            name='name' 
+            type='text' 
+            placeholder='Turla, Arlan Joaquin' 
+            required>
+          </label>
+
+          <label for='email' id='email-label'>Email: 
+            <input 
+            id='email' 
+            name='email' 
+            type='email'
+            placeholder='arlan@email.com'
+            autocomplete='email'
+            required>
+          </label>
+
+          <label for='number' id='number-label'>No. of visits (past month): 
+            <input 
+            id='number' 
+            name='number'
+            type='number'
+            min='1' max='100'
+            placeholder='1-100'
+            required>
+          </label>
+
+          <label for='mobile' id='mobile-label'>Mobile number (optional): 
+            <input
+            id='mobile'
+            name='mobile'
+            type='tel'
+            placeholder='09XX-XXX-XXXX'
+            autocomplete='tel'>
+          </label>
+
+          <label for='visit-date' id='visit-date-label'>Date of most recent visit: 
+            <input
+            id='visit-date' 
+            name='visit-date'
+            type='date'
+            required>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your Visit</legend>
+
+          <label for='dropdown'>Which service did you use?
+            <select id='dropdown' name='service' required>
+              <option value="">Select one</option>
+              <option value="dinein">Dine-in</option>
+              <option value="takeout">Takeout</option>
+              <option value="delivery">Delivery</option>
+              <option value="other">Something else</option>
+            </select>
+          </label>
+
+          <div class='group' role='radiogroup' aria-labelledby='recommend-title'>
+            <span id='recommend-title' class='group-title'>Would you recommend us to a friend?</span>
+            <label class='choice'><input type='radio' name='recommend' value='yes'> Yes</label>
+            <label class='choice'><input type='radio' name='recommend' value='maybe'> Maybe</label>
+            <label class='choice'><input type='radio' name='recommend' value='no'> No</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Rate our Service</legend>
+
+          <div class='rating-row' role='radiogroup' aria-labelledby='rate-staff'>
+            <span id='rate-staff' class='group-title'>Staff Courtesy & Friendliness</span>
+            <div class='scale'>
+              <label class='tile'><input type='radio' name='rate-staff' value='1' required> Very Dissatisfied</label>
+              <label class='tile'><input type='radio' name='rate-staff' value='2'> Dissatisfied</label>
+              <label class='tile'><input type='radio' name='rate-staff' value='3'> Neutral</label>
+              <label class='tile'><input type='radio' name='rate-staff' value='4'> Satisfied</label>
+              <label class='tile'><input type='radio' name='rate-staff' value='5'> Very Satisfied</label>
+            </div>
+          </div>
+
+          <div class='rating-row' role='radiogroup' aria-labelledby='rate-wait'>
+            <span id='rate-wait' class='group-title'>Response & Wait Time</span>
+            <div class='scale'>
+              <label class='tile'><input type='radio' name='rate-wait' value='1' required> Very Dissatisfied</label>
+              <label class='tile'><input type='radio' name='rate-wait' value='2'> Dissatisfied</label>
+              <label class='tile'><input type='radio' name='rate-wait' value='3'> Neutral</label>
+              <label class='tile'><input type='radio' name='rate-wait' value='4'> Satisfied</label>
+              <label class='tile'><input type='radio' name='rate-wait' value='5'> Very Satisfied</label>
+            </div>
+          </div>
+
+          <div class='rating-row' role='radiogroup' aria-labelledby='rate-service'>
+            <span id='rate-service' class='group-title'>Service Experience</span>
+            <div class='scale'>
+              <label class='tile'><input type='radio' name='rate-service' value='1' required> Very Dissatisfied</label>
+              <label class='tile'><input type='radio' name='rate-service' value='2'> Dissatisfied</label>
+              <label class='tile'><input type='radio' name='rate-service' value='3'> Neutral</label>
+              <label class='tile'><input type='radio' name='rate-service' value='4'> Satisfied</label>
+              <label class='tile'><input type='radio' name='rate-service' value='5'> Very Satisfied</label>
+            </div>
+          </div>
+
+          <div class='rating-row' role='radiogroup' aria-labelledby='rate-overall'>
+            <span id='rate-overall' class='group-title'>Overall Experience</span>
+            <div class='scale'>
+              <label class='tile'><input type='radio' name='rate-overall' value='1' required> Very Dissatisfied</label>
+              <label class='tile'><input type='radio' name='rate-overall' value='2'> Dissatisfied</label>
+              <label class='tile'><input type='radio' name='rate-overall' value='3'> Neutral</label>
+              <label class='tile'><input type='radio' name='rate-overall' value='4'> Satisfied</label>
+              <label class='tile'><input type='radio' name='rate-overall' value='5'> Very Satisfied</label>
+            </div>
+          </div>
+          
+        </fieldset>
+
+        <fieldset>
+          <legend>What should we improve?</legend>
+
+          <div class='group'>
+            <label class='choice'><input type='checkbox' name='improve' value='speed'> Shorter wait times</label>
+            <label class='choice'><input type='checkbox' name='improve' value='support'> Customer support</label>
+            <label class='choice'><input type='checkbox' name='improve' value='price'> Pricing</label>
+            <label class='choice'><input type='checkbox' name='improve' value='quality'> Service quality</label>
+            <label class='choice'><input type='checkbox' name='improve' value='clean'> Cleanliness</label>
+            <label class='choice'><input type='checkbox' name='improve' value='hours'> Operating hours</label>
+          </div>
+
+          <label for='comments'>Comments
+            <textarea 
+            id='comments' 
+            name='comments' 
+            rows='4' 
+            maxlength='250'
+            placeholder='Tell us what went wrong or what went well.'></textarea>
+          </label>
+        </fieldset>
+
+        <button type='submit' id='submit'>Submit Feedback</button>
+      </form>  
+    </main>
+  </body>
+</html>
