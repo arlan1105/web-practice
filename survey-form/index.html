@@ -9,7 +9,32 @@
     <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel='stylesheet' href='styles.css'>
   </head>
+  
+      <script>
+      const form = document.getElementById('survey-form');
+      const btn = document.getElementById('submit');
 
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        btn.disabled = true;
+        btn.textContent = 'Sending...';
+
+        try {
+          const res = await fetch(form.action, {
+            method: 'POST',
+            body: new FormData(form),
+            headers: { 'Accept': 'application/json' }
+          });
+          if (!res.ok) throw new Error('Request failed');
+          window.location.href = 'thanks.html';
+        } catch (err) {
+          btn.disabled = false;
+          btn.textContent = 'Submit Feedback';
+          alert('Something went wrong. Please try again.');
+        }
+      });
+    </script>
+  
   <body>
     <main>
 
