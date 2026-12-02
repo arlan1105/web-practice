@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang='en'>
+  <head>
+    <title>No Thank You</title>
+    <meta charset='utf-8'>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel='stylesheet' href='styles.css'>
+    <style>
+      .thanks header::before {
+        display: none;
+      }
+
+      .check {
+        display: grid;
+        place-items: center;
+        width: 72px;
+        height: 72px;
+        margin-bottom: 1.5rem;
+        background: var(--signal);
+        border-bottom: 6px solid var(--ink);
+        color: var(--ink);
+      }
+
+      .check svg {
+        width: 36px;
+        height: 36px;
+      }
+
+      .btn {
+        display: block;
+        width: 100%;
+        margin-top: 2rem;
+        padding: 1rem 1.25rem;
+        background: var(--ink);
+        color: var(--white);
+        border-bottom: 6px solid var(--signal);
+        font-size: 1.05rem;
+        font-weight: 700;
+        text-align: center;
+        text-decoration: none;
+      }
+
+      .btn:hover {
+        background: var(--signal);
+        color: var(--ink);
+        border-bottom-color: var(--ink);
+      }
+
+      .btn:focus-visible {
+        outline: 2px solid var(--ink);
+        outline-offset: 2px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <main class="thanks">
+
+      <header>
+        <div class="check">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true">
+            <path d="M4 12.5l5 5L20 6.5"/>
+          </svg>
+        </div>
+        <h1>Thanks ig!</h1>
+        <p id="description">
+          Your feedback was received. Every response doesn't help me.
+        </p>
+        <p class="sample-note">Sample project. Your response was sent to the trashbin</p>
+      </header>
+
+      <a class="btn" href="index.html">Do NOT submit another response</a>
+
+    </main>
+  </body>
+</html>
